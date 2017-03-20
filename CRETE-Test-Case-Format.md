@@ -18,7 +18,7 @@ crete_make_concolic(&buf2[0], sizeof(buf2), "buf2");
 ...
 ```
 
-Will produce the following test case (little endian, assumes buf1, buf2 data is all 0s):
+Will produce the following test case (big endian, assumes buf1, buf2 data is all 0s):
 
 ```00 00 00 02 00 00 00 04 62 75 66 31 00 00 00 08 00 00 00 00 00 00 00 00 00 00 00 04 62 75 66 32 00 00 00 0f 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00```
 
